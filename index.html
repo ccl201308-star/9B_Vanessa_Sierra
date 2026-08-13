@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vanessa Sierra - Horario</title>
+
+    <style>
+
+        body {
+
+            background-color: #010e26;
+
+            margin: 0;
+
+            padding: 0;
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+
+
+
+        .titulo {
+
+            color: #fff;
+
+        }
+
+
+
+        .contenedor {
+
+            display: flex;
+
+            justify-content: center;
+
+            border: 1px solid white;
+
+        }
+
+
+
+        .conten-principal {
+
+            display: flex;
+
+            border: 1px solid white;
+
+            min-height: 84vh;
+
+        }
+
+
+
+        .parrafo {
+
+            color: #fff;
+
+            margin-left: 50px;
+
+            margin-right: 50px;
+
+            line-height: 1.6;
+
+        }
+
+
+
+        .conten-imagen {
+
+            display: flex;
+
+            border: 1px solid white;
+
+            margin: 10px;
+
+            flex-direction: column;
+
+            align-items: center;
+
+        }
+
+
+
+        .conten-imagen img {
+
+            width: 120px;
+
+            height: 120px;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            border: 4px solid #39ff14;
+
+            margin: 10px;
+
+        }
+
+
+
+        .conten-parrafo {
+
+            display: flex;
+
+            flex-direction: column;
+
+            border: 1px solid white;
+
+            margin: 10px;
+
+            flex: 1;
+
+            min-width: 0;
+
+        }
+
+
+
+        .p-nombre {
+
+            color: #fff;
+
+            font-size: 40px;
+
+            text-align: center;
+
+        }
+
+
+
+        .botones_1 {
+
+            display: flex;
+
+            justify-content: center;
+
+            margin-top: 20px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+
+        .boton_1 {
+
+            display: inline-block;
+
+            padding: 10px 20px;
+
+            color: #fff;
+
+            background: transparent;
+
+            border: 2px solid #39ff14;
+
+            border-radius: 6px;
+
+            text-decoration: none;
+
+            box-shadow: 0 0 8px rgba(57,255,20,0.6), inset 0 0 10px rgba(57,255,20,0.15);
+
+            margin: 10px;
+
+            cursor: pointer;
+
+            font-size: 15px;
+
+            font-weight: 600;
+
+            transition: transform 0.2s;
+
+        }
+
+
+
+        .boton_1:hover {
+
+            transform: scale(1.05);
+
+        }
+
+
+
+        .horario {
+
+            color: #fff;
+
+            text-align: center;
+
+            border: 1px solid white;
+
+            padding: 15px;
+
+            margin-top: 15px;
+
+            width: 100%;
+
+            box-sizing: border-box;
+
+            overflow-x: auto;
+
+            transition: background-color 0.4s ease;
+
+        }
+
+
+
+        .h-titulo {
+
+            color: #39ff14;
+
+            font-size: 28px;
+
+        }
+
+
+
+        .tabla {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            border: 1px solid white;
+
+            margin-top: 10px;
+
+        }
+
+
+
+        .tabla th, .tabla td {
+
+            border: 1px solid white;
+
+            padding: 6px;
+
+            font-size: 13px;
+
+            text-align: center;
+
+            color: #fff;
+
+        }
+
+
+
+        .tabla th {
+
+            background-color: #0a1a3a;
+
+            color: #39ff14;
+
+            font-weight: 700;
+
+        }
+
+
+
+        .tabla td:first-child {
+
+            background-color: #0a1a3a;
+
+            font-weight: 600;
+
+            white-space: nowrap;
+
+        }
+
+
+
+        .horario.bg-yellow {
+
+            background-color: #f1c40f;
+
+        }
+
+
+
+        .horario.bg-celeste {
+
+            background-color: #5dade2;
+
+        }
+
+
+
+        .horario.bg-white {
+
+            background-color: #ffffff;
+
+        }
+
+
+
+        .horario.bg-white .tabla td:not(:first-child) {
+
+            color: #000000;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+   <header>
+
+        <div class="contenedor">
+
+            <h1 class="titulo">Vanessa</h1>
+
+        </div>
+
+    </header>
+
+      <br>
+
+     <div class="conten-principal">
+
+         <div class="conten-imagen">
+
+             <img src="Foto_3.png" alt="Foto de perfil Vanessa" onerror="this.onerror=null; this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2750%27 fill=%27%230a1a3a%27/%3E%3Ccircle cx=%2750%27 cy=%2738%27 r=%2716%27 fill=%27%2339ff14%27/%3E%3Cpath d=%27M22 82c4-14 16-20 28-20s24 6 28 20z%27 fill=%27%2339ff14%27/%3E%3C/svg%3E';">
+
+         </div>
+
+
+
+         <div class="conten-parrafo">
+
+             <h1 class="p-nombre">Vanessa Sierra</h1>
+
+             <p class="parrafo">Hola soy Vanessa estudiante de grado noveno B, tengo 15 años,
+
+             me pasiona la danza y el maquillaje, me gusta andar en bicicleta, mis
+
+             géneros musicales favoritos son el trap y la salsa, mi comida favorita son las lasañas, mi color
+
+             favorito es el azul celeste y el rosa oro y mi hobby es hacer ejercicio.</p>
+
+
+
+          <div class="botones_1">
+
+               <button class="boton_1" id="btn-toggle">Mostrar Horario</button>
+
+               <button class="boton_1" id="btn-color">Cambiar Color</button>
+
+               <button class="boton_1" id="btn-new">Abrir en otra pestaña</button>
+
+            </div>
+
+
+
+       <div class="horario" id="horario" style="display:none;">
+
+              <h1 class="h-titulo">Horario</h1>
+
+              <table class="tabla">
+
+                <tr>
+
+                  <th>tiempo</th>
+
+                  <th>Día 1</th>
+
+                  <th>Día 2</th>
+
+                  <th>Día 3</th>
+
+                  <th>Día 4</th>
+
+                  <th>Día 5</th>
+
+                  <th>Día 6</th>
+
+                  <th>Día 7</th>
+
+                </tr>
+
+               <tr>
+
+                  <td>06:50 am - 07:45 am</td>
+
+                  <td>SOCIALES</td>
+
+                  <td>MATEMÁTICAS</td>
+
+                  <td>FÍSICA</td>
+
+                  <td>ENGLISH</td>
+
+                  <td>MATEMÁTICAS</td>
+
+                  <td>ENGLISH</td>
+
+                  <td>EDUCACIÓN FÍSICA</td>
+
+               </tr>
+
+                <tr>
+
+                  <td>07:45 am - 08:40 am</td>
+
+                  <td>ESPAÑOL</td>
+
+                  <td>EDUCACIÓN FÍSICA</td>
+
+                  <td>ESTADISTICA Y PROBABILIDAD</td>
+
+                  <td>SOCIALES</td>
+
+                  <td>BIOLOGÍA</td>
+
+                  <td>FRANCÉS</td>
+
+                  <td>MATEMÁTICAS</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>08:40 am - 09:35 am</td>
+
+                  <td>D</td>
+
+                  <td>E</td>
+
+                  <td>S</td>
+
+                  <td>C</td>
+
+                  <td>A</td>
+
+                  <td>N</td>
+
+                  <td>SO</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>09:35 am - 10:30 am</td>
+
+                  <td>BIOLOGÍA</td>
+
+                  <td>TECNOLOGÍA</td>
+
+                  <td>SKILLS</td>
+
+                  <td>ESPAÑOL</td>
+
+                  <td>DIBUJO/ SKILLS</td>
+
+                  <td>INGLÉS</td>
+
+                  <td>BIOLOGÍA</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>10:30 am - 11:25 am</td>
+
+                  <td>CATEDRA PARA LA PAZ</td>
+
+                  <td>SOCIALES</td>
+
+                  <td>INGLÉS</td>
+
+                  <td>ÉTICA</td>
+
+                  <td>DIBUJO/SKILLS</td>
+
+                  <td>INGLÉS</td>
+
+                  <td>BIOLOGÍA</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>11:25 am - 12:20 pm</td>
+
+                  <td>GEOMETRIA</td>
+
+                  <td>ESPAÑOL</td>
+
+                  <td>BIOLOGÍA</td>
+
+                  <td>BIOLOGÍA</td>
+
+                  <td>SOCIALES</td>
+
+                  <td>ROBÓTICA</td>
+
+                  <td>ESPAÑOL</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>12:20pm - 12:25pm</td>
+
+                  <td>P</td>
+
+                  <td>A</td>
+
+                  <td>U</td>
+
+                  <td>SA</td>
+
+                  <td>AC</td>
+
+                  <td>TI</td>
+
+                  <td>VA</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>12:25pm - 1:15pm</td>
+
+                  <td>INGLÉS</td>
+
+                  <td>FRANCÉS</td>
+
+                  <td>DANZAS</td>
+
+                  <td>MATEMÁTICAS</td>
+
+                  <td>DANZAS</td>
+
+                  <td>MATEMÁTICAS</td>
+
+                  <td>SOCIALES</td>
+
+                </tr>
+
+                <tr>
+
+                  <td>1:15pm - 2:10pm</td>
+
+                  <td>TECNOLOGÍA</td>
+
+                  <td>FRANCÉS</td>
+
+                  <td>ESPAÑOL</td>
+
+                  <td>PILEO</td>
+
+                  <td>INGLÉS</td>
+
+                  <td>PILEO</td>
+
+                  <td>INGLÉS</td>
+
+                </tr>
+
+                </table>
+
+            </div>
+
+           </div>
+
+       </div>
+
+
+
+    <script>
+
+        const horarioDiv = document.getElementById("horario");
+
+        const btnToggle = document.getElementById("btn-toggle");
+
+        const btnColor = document.getElementById("btn-color");
+
+        const btnNew = document.getElementById("btn-new");
+
+
+
+        function mostrarHorario() {
+
+            horarioDiv.style.display = "block";
+
+            btnToggle.textContent = "Ocultar Horario";
+
+            horarioDiv.scrollIntoView({ behavior: "smooth", block: "start" });
+
+        }
+
+
+
+        function ocultarHorario() {
+
+            horarioDiv.style.display = "none";
+
+            btnToggle.textContent = "Mostrar Horario";
+
+        }
+
+
+
+        btnToggle.addEventListener("click", function() {
+
+            const visible = horarioDiv.style.display === "block";
+
+            if (visible) {
+
+                ocultarHorario();
+
+            } else {
+
+                mostrarHorario();
+
+            }
+
+        });
+
+
+
+        btnColor.addEventListener("click", function() {
+
+            const esBlanco = horarioDiv.classList.contains("bg-white");
+
+            if (esBlanco) {
+
+                horarioDiv.classList.remove("bg-white");
+
+                btnColor.textContent = "Cambiar Color";
+
+            } else {
+
+                horarioDiv.classList.add("bg-white");
+
+                btnColor.textContent = "Volver Color Original";
+
+            }
+
+        });
+
+
+
+        btnNew.addEventListener("click", function() {
+
+            const nuevaVentana = window.open("", "_blank");
+
+            if (!nuevaVentana) {
+
+                alert("El navegador bloqueó la ventana. Permite las ventanas emergentes e intenta de nuevo.");
+
+                return;
+
+            }
+
+            nuevaVentana.document.write(
+
+                '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><title></title></head><body></body></html>'
+
+            );
+
+            nuevaVentana.document.close();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
